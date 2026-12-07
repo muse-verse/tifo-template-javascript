@@ -1,0 +1,30 @@
+{
+  "name": "tifo-javascript-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT-0",
+  "engines": {
+    "node": "26.14.0",
+    "npm": "11.21.3"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "build": "node --check src/config.js && node --check src/service.js && node --check src/main.js",
+    "start": "node src/main.js",
+    "format": "prettier --write *.md *.json *.mjs .github src test",
+    "format:check": "prettier --check *.md *.json *.mjs .github src test",
+    "lint": "eslint . --max-warnings=0",
+    "test": "node --test test/*.test.mjs",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include='src/*.js' test/*.test.mjs"
+  },
+  "dependencies": {
+    "fastify": "5.12.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.2"
+  }
+}
