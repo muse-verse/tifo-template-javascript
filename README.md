@@ -7,7 +7,7 @@ A small Fastify HTTP service in plain JavaScript with native ES modules and the 
 ## Start a service
 
 ```sh
-tifo init --owner YOUR_ORG --name orders-api --template javascript --dir ./orders-api
+tifo app init --owner YOUR_ORG --name orders-api --template javascript --dir ./orders-api
 cd orders-api
 make setup
 make run
