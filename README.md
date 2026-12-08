@@ -2,7 +2,7 @@
 
 # Tifo JavaScript service template
 
-A small Fastify HTTP service in plain JavaScript with native ES modules and the shared Tifo runtime, CI, and container contract. The starter runs directly on Node.js with no build step and no external services. The template is private, so your GitHub credentials need access to it and permission to create the destination repository.
+A small Fastify HTTP service in plain JavaScript with native ES modules and the shared Tifo runtime, CI, and container contract. The starter runs directly on Node.js with no build step and no external services. The template is public. Your GitHub credentials need permission to create the destination repository.
 
 ## Start a service
 
